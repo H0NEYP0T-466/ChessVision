@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="ChessVision — Real-time multiplayer chess">
+</p>
+
 # 🎯 ChessVision
 
 ![GitHub License](https://img.shields.io/github/license/H0NEYP0T-466/ChessVision?style=for-the-badge&color=brightgreen)
