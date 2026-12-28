@@ -1,25 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
-<title id="t">ChessVision</title><desc id="d">A luminous carved ivory knight stands on a receding chessboard in a dramatic match scene, inspired by the application's multiplayer chess.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" role="img">
+<title>ChessVision</title><desc>Two synchronized views of the e4 and e5 pawns, with other pieces omitted.</desc>
 <defs>
-<radialGradient id="night" cx=".28" cy=".33" r=".88"><stop stop-color="#55412d"/><stop offset=".57" stop-color="#1f211e"/><stop offset="1" stop-color="#101411"/></radialGradient>
-<linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2f322c"/><stop offset="1" stop-color="#0c100e"/></linearGradient>
-<linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff3cf"/><stop offset=".32" stop-color="#dec095"/><stop offset=".52" stop-color="#f7e2bd"/><stop offset="1" stop-color="#9c764b"/></linearGradient>
-<linearGradient id="base" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#8d6844"/><stop offset=".45" stop-color="#f4dcaa"/><stop offset="1" stop-color="#b4895d"/></linearGradient>
-<clipPath id="frame"><rect width="1200" height="340" rx="20"/></clipPath>
-</defs><g clip-path="url(#frame)"><rect width="1200" height="340" fill="url(#night)"/>
-<!-- The board is a single receding stage, not a UI. -->
-<path d="M-210 410L308 146 594 146 1100 410Z" fill="url(#board)"/>
-<g fill="#b58863" opacity=".68"><path d="M-40 323L84 260 155 260 58 323Z"/><path d="M155 323L209 260 280 260 254 323Z"/><path d="M350 323L334 260 405 260 449 323Z"/><path d="M545 323L459 260 530 260 644 323Z"/><path d="M101 248L173 210 224 210 174 248Z"/><path d="M247 248L265 210 316 210 320 248Z"/><path d="M393 248L357 210 407 210 466 248Z"/><path d="M539 248L448 210 500 210 612 248Z"/><path d="M193 200L244 174H279L244 200Z"/><path d="M295 200L315 174H350L347 200Z"/><path d="M397 200L386 174H421L449 200Z"/><path d="M499 200L456 174H492L551 200Z"/></g>
-<g stroke="#ddbc8c" stroke-opacity=".26" stroke-width="1.4" fill="none"><path d="M308 146L-210 410M344 146L-22 410M380 146L166 410M416 146L354 410M451 146L542 410M487 146L730 410M523 146L918 410M558 146L1100 410M594 146L1290 410"/><path d="M244 174H646M173 210H716M84 260H803M-40 323H929"/></g>
-<ellipse cx="288" cy="303" rx="143" ry="25" fill="#0c0e0b" opacity=".76"/>
-<g transform="translate(297 167)">
- <path d="M-109 95Q-117 110-112 125Q-110 138 0 140Q111 138 114 125L108 95Z" fill="url(#base)" stroke="#ae885a" stroke-width="2"/>
- <ellipse cy="95" rx="109" ry="21" fill="#f3d3a0" stroke="#fff1cd" stroke-width="2"/><ellipse cy="126" rx="111" ry="12" fill="#b99162" opacity=".7"/>
- <path d="M-87 91Q-75 70-63 44Q-47 12-53-18L-85 8Q-112 12-107-9L-75-48-59-88-29-82-9-113Q32-106 55-76Q93-37 91 12Q96 57 71 91Q0 111-87 91Z" fill="url(#ivory)" stroke="#b38c5f" stroke-width="3"/>
- <path d="M-9-113Q32-106 55-76Q93-37 91 12Q96 57 71 91L55 91Q75 50 66 7Q61-50 16-73L4-86Z" fill="#986e46" opacity=".6"/>
- <path d="M-58-86l-3 28M-51-21l-31 11M-77 44Q-44 13-53-18M-86 91Q0 110 71 91" fill="none" stroke="#fff4d5" stroke-width="4" stroke-linecap="round"/>
- <circle cx="-49" cy="-48" r="6" fill="#6b492e"/><ellipse cx="-49" cy="-50" rx="2.5" ry="2" fill="#fff4d7"/>
+<pattern id="sq" width="52" height="52" patternUnits="userSpaceOnUse"><path fill="#488279" d="M0 0h52v52H0z"/><path fill="#f5e7cd" d="M0 0h26v26H0zM26 26h26v26H26z"/></pattern>
+<path id="p" stroke="#16232a" stroke-width="2" d="M-9 10l6-11a6 6 0 1 1 6 0l6 11z"/>
+</defs>
+<path fill="#112d32" d="M0 0h1200v300H0z"/>
+<text x="40" y="149" font-size="83" font-family="Arial,sans-serif" font-weight="bold" fill="#fff5dc" letter-spacing="-3">ChessVision</text>
+<text x="46" y="207" font-size="32" font-family="Arial,sans-serif" fill="#a8eacd">Real-time multiplayer chess</text>
+<g transform="translate(620 46)">
+<rect width="208" height="208" fill="url(#sq)"/>
+<use xlink:href="#p" x="117" y="91" fill="#192126"/><use xlink:href="#p" x="117" y="117" fill="white"/>
 </g>
-<path d="M0 0H1200V340H0Z" fill="none" stroke="#c6a976" stroke-opacity=".18" stroke-width="2"/>
-<g font-family="Georgia,'Times New Roman',serif" text-anchor="middle"><text x="820" y="160" font-size="91" font-weight="700" letter-spacing="-3" fill="#f0d9b5">ChessVision</text><text x="820" y="211" font-size="31" fill="#d3b898">Two players. One board.</text></g>
-</g></svg>
+<g transform="translate(935 46)">
+<rect width="208" height="208" fill="url(#sq)"/>
+<use xlink:href="#p" x="91" y="91" fill="white"/><use xlink:href="#p" x="91" y="117" fill="#192126"/>
+</g>
+<path stroke="#a8eacd" fill="none" stroke-width="6" d="M847 138h65l-16-16m16 40h-65l16 16"/>
+</svg>
